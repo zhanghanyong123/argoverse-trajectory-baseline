@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+data/demo/
+data/argoverse/
+data/argoverse_sample/
+results/
+results_sample/
+*.tar.gz
+*.tgz
+*.zip

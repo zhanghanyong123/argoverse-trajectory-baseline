@@ -1,0 +1,34 @@
+{
+  "methods": [
+    {
+      "method": "constant_velocity",
+      "method_label": "Constant Velocity",
+      "num_samples": 5,
+      "k": 6,
+      "obs_len": 20,
+      "pred_len": 30,
+      "velocity_window": 5,
+      "miss_threshold": 2.0,
+      "ADE": 3.421072458695511,
+      "FDE": 8.885971147922511,
+      "minADE": 2.0870878348956365,
+      "minFDE": 5.176674624485902,
+      "MR": 1.0
+    },
+    {
+      "method": "constant_acceleration",
+      "method_label": "Constant Acceleration",
+      "num_samples": 5,
+      "k": 6,
+      "obs_len": 20,
+      "pred_len": 30,
+      "velocity_window": 5,
+      "miss_threshold": 2.0,
+      "ADE": 3.864616601044046,
+      "FDE": 10.438905630988248,
+      "minADE": 2.2220098560697354,
+      "minFDE": 6.442487240024578,
+      "MR": 0.6
+    }
+  ]
+}
